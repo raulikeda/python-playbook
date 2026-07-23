@@ -1,0 +1,56 @@
+site_name: Playbook de Programação Python
+site_description: >-
+  Um catálogo de padrões de raciocínio para você reconhecer e resolver
+  problemas de programação em Python — não decorar sintaxe, aprender a
+  pensar como quem já programa.
+repo_url: https://github.com/raulikeda/python-playbook
+repo_name: raulikeda/python-playbook
+copyright: Conteúdo gerado com a ajuda do Claude (Anthropic).
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Mudar para modo escuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Mudar para modo claro
+  features:
+    - navigation.top
+    - navigation.indexes
+    - navigation.expand
+    - search.suggest
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Início: index.md
+  - "1. Antes de programar: como pensar": 01-fundamentos-raciocinio.md
+  - "2. Padrões sobre listas/sequências": 02-padroes-listas-sequencias.md
+  - "3. Padrões com strings": 03-padroes-strings.md
+  - "4. Padrões com while e controle de fluxo": 04-padroes-while-controle-fluxo.md
+  - "5. Padrões com funções e decomposição": 05-padroes-funcoes-decomposicao.md
+  - "6. Padrões com recursão": 06-padroes-recursao.md
+  - "7. Padrões com dicionários/estruturas": 07-padroes-dicionarios.md
+  - "8. Padrões com matrizes/listas de listas": 08-padroes-matrizes.md
+  - "9. Erros e diagnósticos": 09-erros-diagnosticos.md
+  - "10. Do texto ao código": 10-texto-ao-codigo.md
+  - "11. Como praticar": 11-exercicios-progressao.md
+  - "12. Glossário e referência rápida": 12-meta-apendices.md
